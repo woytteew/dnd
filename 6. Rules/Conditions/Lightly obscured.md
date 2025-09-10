@@ -1,0 +1,1 @@
+- disadvantage on Wisdom ([Perception](https://www.dndbeyond.com/sources/dnd/free-rules/playing-the-game#Skills)) checks that rely on sight

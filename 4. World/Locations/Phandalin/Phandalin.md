@@ -2,6 +2,17 @@
 - Around 40 to 50 simple wooden houses
 - Inhabited by settlers from [[Neverwinter]] and Waterdeep, that believe they can make money out of the mines
 	- Farmers, woodcutter, fur trades
+
+### NPCs
+
+| Name                | Location              | Occupation      | Notes |
+| ------------------- | --------------------- | --------------- | ----- |
+| [[Linene Graywind]] | [[Lionshield Coster]] | Weapon merchant |       |
+| [[Goror Shoz]]      |                       | Farmer          |       |
+| [[Adabra Gwynn]]    |                       | Potion seller   |       |
+
+
+
  
 ### Settler behaviors
 - The people are not happy about the arrival of the dragon

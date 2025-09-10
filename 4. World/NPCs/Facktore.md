@@ -1,0 +1,8 @@
+- gnome from [[Gnomegarde]]
+- Sits on crossbow in room G6
+- Attack anyone on sight
+	- Knows about the disappearances a witnessed the attack of the king [[Korboz]]
+	- She is afraid
+- Inventor of this contraption
+- She stops when the contraption is broken
+- She might give them an old folding ladder 10ft if they don't kill them to apologize

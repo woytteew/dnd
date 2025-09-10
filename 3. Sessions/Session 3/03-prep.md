@@ -1,0 +1,1 @@
+- [[Gnomegarde Quest]] bude na vyvesce po dokonceni ukolu [[Dwarven Excavation Quest]]

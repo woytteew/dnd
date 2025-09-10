@@ -1,0 +1,1 @@
+![[rock-gnome-recluse.png]]
