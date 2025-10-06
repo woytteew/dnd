@@ -1,0 +1,2 @@
+- Make [[Ula]] visit [[Phandalin]]
+	- [[Garmiir]] invited her to learn more about the goddess [[Berronar Truesilver]]

@@ -1,0 +1,14 @@
+- Nasli ten velky drahokam
+	- Nechali ho tam
+	- Trpaslici tam zustali aby vzali ten drahokam
+- Zabili orky
+- Potom sli do [[Phandalin]] tam gamblili zase s [[Linene Graywind]]
+	- Simon zkousel rizz
+- Potom tam trosku resili veci ve vane
+- Pepa sel k [[Adabra Gwynn]] dostal 2 potaky a dal bylinky na uvareni
+- Prodali veci u [[Linene Graywind]]
+	- Zbrane z orku
+- Potom sli do [[Phandalin Miner's Exchange]]
+	- Tam prodali drahokamy
+- 3 mesice dozadu se zacli sirit zvesti o drakovi
+- Pozvali ji na vecer do hospody

@@ -1,0 +1,3 @@
+- gnomka z [[Gnomegarde]]
+- bratr: [[Fibblestib]]
+- zamilovala se do Garmiir
