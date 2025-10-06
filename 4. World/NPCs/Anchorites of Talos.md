@@ -1,0 +1,1 @@
+![[anchorite-of-talos.png]]

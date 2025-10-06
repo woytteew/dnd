@@ -1,0 +1,2 @@
+- Po dlouhém odpočinku můžeš **jedno kouzlo, které jsi právě seslal**, „uložit“ do krystalu.
+- Jednou během dne můžeš kouzlo **seslat z krystalu** bez použití spell slotu (musí být stejné úrovně, jakou umíš normálně sesílat)

@@ -17,3 +17,5 @@ https://docs.google.com/document/d/12ePQYbdZlQ7RrnvN2-1efuapPnD3_lTb59IHJ7qRIv4/
 
 https://www.dropbox.com/scl/fi/dfrhbjt14jrrhc2ikmhaj/Wilderness_Survival_Guide.pdf?rlkey=vqord0odu1bntxasuiucck8sj&e=1&dl=0
 
+
+
