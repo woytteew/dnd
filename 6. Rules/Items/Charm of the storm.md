@@ -1,0 +1,1 @@
+You become charged with the power of the storm, to the extent that tiny sparks crackle in your eyes. You can cast the [lightning bolt](https://www.dndbeyond.com/spells/2167-lightning-bolt) spell (3rd-level version) as an action. Once used three times, the charm vanishes from you.
