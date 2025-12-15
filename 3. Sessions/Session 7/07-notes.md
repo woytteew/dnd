@@ -1,0 +1,5 @@
+- Drevenny amulet s podobiznou kralovny
+	- Ma cursed effect ze se da sundat jen pri zapadu slunce
+- [[Garmiir]] a Ellion smrdi
+	- Disadvantage na persuasion
+- Porazili 3 [[Ankgheg]] next to the tents

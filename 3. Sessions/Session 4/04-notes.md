@@ -16,7 +16,7 @@
 	- rekli jim ze nevi o shapeshiftrovi
 	- a ze zmizeli dva gnomove
 	- rekli jim ze jim daji odmenu kdyz vyleci a odlepi krale
-	- [[Fibblestib]] [[Pepa]] odmodril
+	- [[Fibblestib]] [[Elion]] odmodril
 	- Ula je sestra [[Fibblestib]]a
 - pak sli do truni roomky, nasli tajnou cestu
 - potkali [[Korboz]], a presvedcili ho ze nejsou mimici

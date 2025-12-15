@@ -4,49 +4,84 @@
     "type": "split",
     "children": [
       {
-        "id": "bf65379761bca8c9",
+        "id": "ac854e77bf9d4976",
         "type": "tabs",
         "children": [
           {
-            "id": "dbf78823544ee36b",
+            "id": "172513418325f62b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2. Adventure/Side quests/King's Puzzle.md",
+                "file": "3. Sessions/Session 7/07-notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "King's Puzzle"
+              "title": "07-notes"
             }
           },
           {
-            "id": "83b7e44b8758632b",
+            "id": "f52a01f9d1172537",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "6. Rules/Items/Arcane Crystal of Recollection.md",
+                "file": "2. Adventure/Logger's Camp Quest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Arcane Crystal of Recollection"
+              "title": "Logger's Camp Quest"
             }
           },
           {
-            "id": "4be9619f8bd65ec3",
+            "id": "2bb17acdcda6a389",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Useful links.md",
+                "file": "4. World/Locations/Neverwinter wood/Logger's Camp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Useful links"
+              "title": "Logger's Camp"
+            }
+          },
+          {
+            "id": "469e696cf9f2d484",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "6. Rules/Monsters/Ankgheg.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ankgheg"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "19536076fb830551",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "feca33b14892ba90",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3. Sessions/Session 7/07-prep.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "07-prep"
             }
           }
         ]
@@ -81,7 +116,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "file: halia",
+                "query": "file: stone",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -106,7 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 230.5
+    "width": 200
   },
   "right": {
     "id": "f47c880b24b14ef1",
@@ -122,6 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "2. Adventure/Side quests/King's Puzzle.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -131,7 +167,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for King's Puzzle"
             }
           },
           {
@@ -140,12 +176,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2. Adventure/Adventure map.md",
+                "file": "3. Sessions/Session 6/06-prep.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Adventure map"
+              "title": "Outgoing links from 06-prep"
             }
           },
           {
@@ -187,6 +223,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
       "bases:Create new base": false,
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
@@ -195,57 +232,55 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "dbf78823544ee36b",
+  "active": "feca33b14892ba90",
   "lastOpenFiles": [
-    "Lektvar rozkose.md",
-    "2. Adventure/Side quests/King's Puzzle.md",
-    "6. Rules/Items/Ring of passion.md",
-    "6. Rules/Items/Ring of protection.md",
-    "6. Rules/Items/Cloak of Spell Resistance.md",
-    "6. Rules/Items/Amulet Autority.md",
-    "6. Rules/Items/Arcane Crystal of Recollection.md",
-    "1. PCs/Elion.pdf",
-    "6. Rules/Items/Wand of smiles.md",
-    "Adamantine Greatsword.md",
-    "zzz_attachments/Pasted image 20251006154251.png",
-    "6. Rules/Items/Sword of Vengeance.md",
-    "zzz_attachments/Pasted image 20251006153744.png",
-    "Notes/Useful links.md",
-    "Excalidraw/Drawing 2025-10-06 14.41.15.excalidraw.md",
-    "Excalidraw/Drawing 2025-10-06 14.42.22.excalidraw.md",
-    "3. Sessions/Session 5/05-prep.md",
-    "Excalidraw/Drawing 2025-10-06 14.41.56.excalidraw.md",
-    "Excalidraw",
-    "2. Adventure/Phandalin tales.md",
-    "2. Adventure/Adventure map.md",
+    "6. Rules/Monsters/Ankgheg.md",
+    "1. PCs/Solrig.pdf",
+    "3. Sessions/Session 7/07-notes.md",
     "2. Adventure/Logger's Camp Quest.md",
     "4. World/Locations/Neverwinter wood/Logger's Camp.md",
+    "2. Adventure/Adventure map.md",
+    "6. Rules/Items/Wand of smiles.md",
+    "2. Adventure/Side quests/King's Puzzle.md",
+    "3. Sessions/Session 7/07-prep.md",
+    "6. Rules/Items/Amulet Autority.md",
+    "Adamantine Greatsword.md",
+    "6. Rules/Items/Ring of passion.md",
+    "6. Rules/Items/Ring of protection.md",
+    "3. Sessions/Session 6/06-notes.md",
+    "1. PCs/Garmiir.md",
+    "4. World/NPCs/Anchorites of Talos.md",
     "4. World/NPCs/Tibor Wester.md",
-    "6. Rules/Monsters/Ankgheg.md",
-    "zzz_attachments/Pasted image 20251006140452.png",
-    "4. World/Locations/High Road.md",
-    "4. World/Locations/Neverwinter wood/Neverwinter wood.md",
-    "4. World/Locations/Neverwinter wood",
-    "4. World/Locations/Neverwinter wood/Woodland Manse.md",
-    "4. World/Locations/Neverwinter woods",
-    "4. World/Locations/Gnomegarde.md",
-    "4. World/NPCs/Elmar Barthen.md",
-    "zzz_attachments/ankheg.png",
-    "zzz_attachments/rock-gnome-recluse.png",
-    "zzz_attachments/anchorite-of-talos.png",
-    "zzz_attachments/Pasted image 20250910163900.png",
-    "3. Sessions/Session 5",
+    "4. World/NPCs/Goror Shoz.md",
+    "3. Sessions/Session 6/06-prep.md",
+    "3. Sessions/Session 4/04-notes.md",
+    "3. Sessions/Session 6/Untitled.md",
+    "3. Sessions/Session 7",
+    "3. Sessions/Session 3/03-notes.md",
+    "3. Sessions/Session 2/02-notes.md",
+    "3. Sessions/Session 3/03-prep.md",
     "1. PCs/Simon.pdf",
+    "1. PCs/Elion.pdf",
     "1. PCs/Garmiir_Mehigirr_Lore.pdf",
-    "1. PCs/Solrig.pdf",
+    "4. World/Locations/Phandalin/Barthen's Provisions.md",
+    "4. World/NPCs/Adabra Gwynn.md",
+    "3. Sessions/Session 6",
     "Notes/General D&D Cheat Sheet v2.pdf",
-    "Notes/Unconfirmed 966386.crdownload",
+    "zzz_attachments/ankheg.png",
+    "zzz_attachments/anchorite-of-talos.png",
+    "zzz_attachments/Pasted image 20251006154251.png",
+    "zzz_attachments/Pasted image 20251006153744.png",
+    "zzz_attachments/Pasted image 20251006140452.png",
+    "Excalidraw",
+    "4. World/Locations/Neverwinter wood",
+    "3. Sessions/Session 5",
     "zzz_attachments/wild-magic-effect.png",
+    "zzz_attachments/rock-gnome-recluse.png",
     "zzz_attachments/mimic.png",
-    "zzz_attachments/gnomegarde.png"
+    "zzz_attachments/gnomegarde.png",
+    "zzz_attachments/Pasted image 20250910163900.png"
   ]
 }

@@ -1,0 +1,22 @@
+- Talk s [[Goror Shoz]]
+	- Byl to proutnik za mlada
+	- V [[Neverwinter]] se najde spicate ucho
+	- Utekl ven aby se zgrcal
+- Talk s [[Adabra Gwynn]]
+	- [[Solrig]] se ptal jestli dela drogy
+- Rozjeli to
+	- [[Garmiir]] chtel rozsekat stul
+- Dali si panaka s hodspodkym
+- Kalba do ctyr do rana
+	- [[Garmiir]] se probudil v pohode
+	- [[Solrig]] ma exhaustion
+	- [[Elion]] ma exhaustion a zgrcal [[Shrine of Luck]]
+- [[Garmiir]] sel do pokoje za [[Solrig]] jak je na tom
+- [[Elion]] se utrel a dal si dalsi pivo v hospode
+- Behem toho klepali na [[Elion]] a nebyl tam
+- Potom ho nasli dole s pivem
+- Odjeli do [[Neverwinter wood]]
+	- Kance objeli
+- Ztratili se
+- Nasli barak
+- Dokoncili puzzle

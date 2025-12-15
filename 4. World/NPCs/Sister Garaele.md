@@ -1,4 +1,4 @@
-- Zealous dwarf/elf acolyte
+- Zealous dwarf acolyte
 - Out of town [[Phandalin]]
 	- On a mission in [[Neverwinter]]
 - Member of [[Harpers]]

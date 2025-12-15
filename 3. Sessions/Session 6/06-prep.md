@@ -1,0 +1,14 @@
+- [[Adabra Gwynn]] dela lektvar nevolnosti pro [[Elion]]
+- Koncilo to behem [[Stonehillska noc]], potom co [[Halia Thornton]] odesla
+	- Rekla jim ze se o [[Neverwinter wood]] rikal ze ho oplyva nejaka zvlastni magie
+
+- Pusti se do ukolu [[Logger's Camp Quest]]
+	- Cesta do [[Logger's Camp]] jim zabere 2 dny
+- Kdyz vstoupi do lesa maji encounter s Wild boar
+	- `Asi osmnáct metrů před tebou stojí v malé mýtině divoký kanec. Podezřívavě na tebe zírá.`
+	- Ve skutecnosti to je [[Anchorites of Talos]] jmenem Drethna
+		- Neutoci, pouze v sebeobrane
+		- Pokud na ni zautoci a je usetrena tak bezi varovat ostatni do [[Woodland Manse]]
+- Behem cesty nekdy vecer zabloudi, at nekdo rollne Survival check
+	- Vecer pri zakladani campu uvidi svetlo
+		- Drevennou opustena budova, kde je [[King's Puzzle]]

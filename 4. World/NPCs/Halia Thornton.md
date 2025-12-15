@@ -13,3 +13,9 @@
 	- Uctiva [[Berronar Truesilver]]
 - Zna jejich jmena
 - Chcou na draka kvuli bohatstvi
+- [[Gnomegarde]]
+	- Info o [[Mimic]]
+	- Zapomneli se zeptat na draka
+- Nechteji zustat v [[Phandalin]]
+- Vymena [[Harbin Wester]]
+	- Parta s tim nema problem pokud to nebude nasilne

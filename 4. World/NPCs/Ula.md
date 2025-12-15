@@ -1,3 +1,4 @@
 - gnomka z [[Gnomegarde]]
 - bratr: [[Fibblestib]]
 - zamilovala se do Garmiir
+- planuje navstevu [[Garmiir]] v [[Phandalin]] na msi

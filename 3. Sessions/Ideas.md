@@ -1,2 +1,5 @@
 - Make [[Ula]] visit [[Phandalin]]
 	- [[Garmiir]] invited her to learn more about the goddess [[Berronar Truesilver]]
+- [[Halia Thornton]] vymeni [[Harbin Wester]] jako starosta [[Phandalin]]
+	- Pri utoku orku na [[Phandalin]]???
+- [[Sister Garaele]] might return sooner from [[Phandalin]]??
