@@ -13,60 +13,47 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. World/Locations/Neverwinter wood/Logger's Camp.md",
+                "file": "2. Adventure/Logger's Camp Quest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Logger's Camp"
+              "title": "Logger's Camp Quest"
+            }
+          },
+          {
+            "id": "6d53996b067a7a26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3. Sessions/Session 8/08-notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "08-notes"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "11877fc7e7240e50",
         "type": "tabs",
         "children": [
           {
-            "id": "119ef14f7a83d94c",
+            "id": "f38bd9b96b4639e0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. World/Locations/Tower of Storms.md",
+                "file": "3. Sessions/Session 8/08-prep.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tower of Storms"
-            }
-          },
-          {
-            "id": "d221e53fbc805242",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. World/Gods/Talos.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Talos"
-            }
-          },
-          {
-            "id": "7f31f1c152a1554d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2. Adventure/Phandalin tales.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Phandalin tales"
+              "title": "08-prep"
             }
           }
         ]
@@ -101,7 +88,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "file: stone",
+                "query": "file: Halia",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -220,40 +207,41 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "119ef14f7a83d94c",
+  "active": "6d53996b067a7a26",
   "lastOpenFiles": [
-    "zzz_attachments/Pasted image 20251215170454.png",
-    "4. World/Gods/Talos.md",
-    "6. Rules/Items/Charm of the storm.md",
-    "4. World/Locations/Tower of Storms.md",
-    "6. Rules/Monsters/Harpy.md",
-    "4. World/Locations/Neverwinter wood/Logger's Camp.md",
-    "4. World/Locations/Umbrage Hill.md",
-    "zzz_attachments/Pasted image 20251215153853.png",
-    "2. Adventure/Phandalin tales.md",
-    "2. Adventure/Umbrage Hill Quest.md",
-    "3. Sessions/Session 7/07-notes.md",
-    "3. Sessions/Session 8/08-prep.md",
-    "3. Sessions/Session 7/07-prep.md",
-    "3. Sessions/Session 8",
-    "6. Rules/Monsters/Ankgheg.md",
-    "1. PCs/Solrig.pdf",
     "2. Adventure/Logger's Camp Quest.md",
-    "2. Adventure/Adventure map.md",
-    "6. Rules/Items/Wand of smiles.md",
+    "3. Sessions/Session 8/08-notes.md",
+    "4. World/Locations/Neverwinter wood/Logger's Camp.md",
+    "4. World/NPCs/Halia Thornton.md",
+    "3. Sessions/Session 8/08-prep.md",
+    "4. World/Locations/Phandalin/Stonehill inn.md",
+    "1. PCs/Solrig.pdf",
+    "4. World/NPCs/Tibor Wester.md",
+    "6. Rules/Monsters/Ankgheg.md",
+    "3. Sessions/Session 7/07-notes.md",
+    "1. PCs/Elion.pdf",
     "2. Adventure/Side quests/King's Puzzle.md",
-    "6. Rules/Items/Amulet Autority.md",
-    "Adamantine Greatsword.md",
     "6. Rules/Items/Ring of passion.md",
     "6. Rules/Items/Ring of protection.md",
+    "6. Rules/Items/Wand of smiles.md",
+    "2. Adventure/Phandalin tales.md",
+    "Notes/Character creation.md",
+    "4. World/Gods/Talos.md",
+    "4. World/Locations/Tower of Storms.md",
+    "zzz_attachments/Pasted image 20251215170454.png",
+    "6. Rules/Items/Charm of the storm.md",
+    "6. Rules/Monsters/Harpy.md",
+    "4. World/Locations/Umbrage Hill.md",
+    "zzz_attachments/Pasted image 20251215153853.png",
+    "2. Adventure/Umbrage Hill Quest.md",
+    "3. Sessions/Session 7/07-prep.md",
+    "3. Sessions/Session 8",
+    "2. Adventure/Adventure map.md",
+    "6. Rules/Items/Amulet Autority.md",
+    "Adamantine Greatsword.md",
     "3. Sessions/Session 6/06-notes.md",
-    "1. PCs/Garmiir.md",
-    "4. World/NPCs/Anchorites of Talos.md",
-    "4. World/NPCs/Tibor Wester.md",
-    "4. World/NPCs/Goror Shoz.md",
     "3. Sessions/Session 7",
     "1. PCs/Simon.pdf",
-    "1. PCs/Elion.pdf",
     "1. PCs/Garmiir_Mehigirr_Lore.pdf",
     "3. Sessions/Session 6",
     "Notes/General D&D Cheat Sheet v2.pdf",
@@ -266,7 +254,6 @@
     "4. World/Locations/Neverwinter wood",
     "zzz_attachments/wild-magic-effect.png",
     "zzz_attachments/rock-gnome-recluse.png",
-    "zzz_attachments/mimic.png",
-    "zzz_attachments/gnomegarde.png"
+    "zzz_attachments/mimic.png"
   ]
 }

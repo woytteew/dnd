@@ -12,22 +12,22 @@
 - After each success they get a new hint
 
 # Members
-- [x] Kral - [[Amulet Autority]]
-- [x] Kralovna - [[Ring of passion]]
-- [x] Princezna - [[Cloak of Spell Resistance]]
-- [x] Kuchar - Drevenny amulet s podobiznou kralovny +1 Persuasion na zadane zeny -1 se zadanymi muzi
+- [ ] Kral - [[Amulet Autority]]
+- [ ] Kralovna - [[Ring of passion]]
+- [ ] Princezna - [[Cloak of Spell Resistance]]
+- [ ] Kuchar - Drevenny amulet s podobiznou kralovny +1 Persuasion na zadane zeny -1 se zadanymi muzi
 - [x] 2x Nikdo
 - [x] Otec - Vsechny obejme a zacnou smrdet - disadvantage na persuasion
-- [x] Rytir - Poda mu [[Adamantine Greatsword]]
-- [x] Pes - Kost stesti, jednou muzes opakovat hod pak zmizi
-- [x] Klara - Da kvetiny
-- [x] Kovar - Pretransformuje [[Garmiir]] armor na [Adamantit](https://www.dndbeyond.com/magic-items/5370-adamantine-armor)
-- [x] Lovec - Srnci kuze
-- [x] Sluzebna - Parfem persuasion +1 persuasion na hodinu
-- [x] Obchodnik - Z kapsy vysype zlataky a svitek (50 gp, Identify)
-- [x] Sasek - [[Wand of smiles]]
-- [x] Tlustoch - 6 Sausages - 1d6 healing
-- [x] Lenoch - Polstar, kdyz si na nej lehnes okamzite usnes
+- [ ] Rytir - Poda mu [[Adamantine Greatsword]]
+- [ ] Pes - Kost stesti, jednou muzes opakovat hod pak zmizi
+- [ ] Klara - Da kvetiny
+- [ ] Kovar - Pretransformuje [[Garmiir]] armor na [Adamantit](https://www.dndbeyond.com/magic-items/5370-adamantine-armor)
+- [ ] Lovec - Srnci kuze
+- [ ] Sluzebna - Parfem persuasion +1 persuasion na hodinu
+- [ ] Obchodnik - Z kapsy vysype zlataky a svitek (50 gp, Identify)
+- [ ] Sasek - [[Wand of smiles]]
+- [ ] Tlustoch - 6 Sausages - 1d6 healing
+- [ ] Lenoch - Polstar, kdyz si na nej lehnes okamzite usnes
 - [x] Bard - Vsechny inspiruje hudbou - Advantage na dalsi hod
 
 # Hints
