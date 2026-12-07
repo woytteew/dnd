@@ -4,7 +4,7 @@
 	- Dal jim info o [[Tower of Storms]]
 - [[Harbin Wester]] a [[Tibor Wester]] jsou z [[Neverwinter]]
 
-
+- preplatili 5 noci
 ```
 Orkové zaútočili na Butterskull Ranch, pět mil východně od Conyberry podél Triboar Trail! Vyrazte tam co nejrychleji, zhodnoťte škody a pomozte, jak jen můžete. Majitel ranče Alfonse ‚Big Al‘ Kalazorn je bývalý šerif, který vás za vaši pomoc může odměnit. Pokud je mrtvý, vraťte se k městskému správci Harbinu Westerovi s důkazem Kalazornovy smrti a obdržíte odměnu 100 zlatých.
 ```

@@ -1,0 +1,4 @@
+- Walks and talks like a giant
+- Pracoval jako **hledač zlata (gold prospector)**, **horník (miner)**, **kožedělný obchodník (fur trader)**, **korzar (privateer)** a **lovec velryb (whaler)**.
+- Dokonce **několik sezón vedl obchodní stanici** na okraji **Neverwinteru**.
+- [Stats](https://www.dndbeyond.com/monsters/338592-don-jon-raskin)

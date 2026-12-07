@@ -4,56 +4,43 @@
     "type": "split",
     "children": [
       {
-        "id": "19536076fb830551",
+        "id": "ebfb33ceca30bbbb",
         "type": "tabs",
         "children": [
           {
-            "id": "571aedfe54acea41",
+            "id": "5d328396e5c9ad9a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2. Adventure/Logger's Camp Quest.md",
+                "file": "4. World/Locations/Butterskull ranch.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Logger's Camp Quest"
+              "title": "Butterskull ranch"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "be0a6a2f425a8db3",
+        "type": "tabs",
+        "children": [
           {
             "id": "6d53996b067a7a26",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Sessions/Session 8/08-notes.md",
+                "file": "3. Sessions/Session 13/13-prep.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "08-notes"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "11877fc7e7240e50",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "f38bd9b96b4639e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3. Sessions/Session 8/08-prep.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "08-prep"
+              "title": "13-prep"
             }
           }
         ]
@@ -76,7 +63,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -88,7 +77,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "file: Halia",
+                "query": "adaman",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -129,7 +118,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2. Adventure/Side quests/King's Puzzle.md",
+                "file": "3. Sessions/Session 11/11-notes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +128,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for King's Puzzle"
+              "title": "Backlinks for 11-notes"
             }
           },
           {
@@ -148,12 +137,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3. Sessions/Session 6/06-prep.md",
+                "file": "3. Sessions/Session 11/11-notes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 06-prep"
+              "title": "Outgoing links from 11-notes"
             }
           },
           {
@@ -177,16 +166,17 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2. Adventure/Dragon's Location.md",
+                "file": "3. Sessions/Session 13/13-prep.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Dragon's Location"
+              "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -209,51 +199,51 @@
   },
   "active": "6d53996b067a7a26",
   "lastOpenFiles": [
-    "2. Adventure/Logger's Camp Quest.md",
-    "3. Sessions/Session 8/08-notes.md",
-    "4. World/Locations/Neverwinter wood/Logger's Camp.md",
-    "4. World/NPCs/Halia Thornton.md",
-    "3. Sessions/Session 8/08-prep.md",
-    "4. World/Locations/Phandalin/Stonehill inn.md",
-    "1. PCs/Solrig.pdf",
-    "4. World/NPCs/Tibor Wester.md",
-    "6. Rules/Monsters/Ankgheg.md",
-    "3. Sessions/Session 7/07-notes.md",
+    "4. World/Locations/Butterskull ranch.md",
+    "3. Sessions/Session 13/13-prep.md",
+    "4. World/NPCs/Alfonse Kalazorn.md",
+    "2. Adventure/Butterskull Ranch Quest.md",
     "1. PCs/Elion.pdf",
     "2. Adventure/Side quests/King's Puzzle.md",
-    "6. Rules/Items/Ring of passion.md",
-    "6. Rules/Items/Ring of protection.md",
-    "6. Rules/Items/Wand of smiles.md",
-    "2. Adventure/Phandalin tales.md",
-    "Notes/Character creation.md",
-    "4. World/Gods/Talos.md",
-    "4. World/Locations/Tower of Storms.md",
-    "zzz_attachments/Pasted image 20251215170454.png",
-    "6. Rules/Items/Charm of the storm.md",
-    "6. Rules/Monsters/Harpy.md",
-    "4. World/Locations/Umbrage Hill.md",
-    "zzz_attachments/Pasted image 20251215153853.png",
-    "2. Adventure/Umbrage Hill Quest.md",
-    "3. Sessions/Session 7/07-prep.md",
-    "3. Sessions/Session 8",
+    "3. Sessions/Session 12/12-notes.md",
+    "3. Sessions/Session 11/11-prep.md",
+    "6. Rules/Items/Mystery key.md",
+    "Axeholm.md",
+    "6. Rules/Conditions/Lycanthropy.md",
+    "2. Adventure/Axelholm Quest.md",
+    "2. Adventure/Gnomegarde Quest.md",
+    "2. Adventure/Dwarven Excavation Quest.md",
+    "2. Adventure/Dragon's Location.md",
     "2. Adventure/Adventure map.md",
-    "6. Rules/Items/Amulet Autority.md",
-    "Adamantine Greatsword.md",
-    "3. Sessions/Session 6/06-notes.md",
-    "3. Sessions/Session 7",
-    "1. PCs/Simon.pdf",
+    "2. Adventure/Side quests/Clear ancient runes.md",
+    "3. Sessions/Rule Improvements.md",
+    "1. PCs/Garmiir.pdf",
+    "3. Sessions/Ideas.md",
+    "1. PCs/Solrig.pdf",
     "1. PCs/Garmiir_Mehigirr_Lore.pdf",
-    "3. Sessions/Session 6",
-    "Notes/General D&D Cheat Sheet v2.pdf",
-    "zzz_attachments/ankheg.png",
-    "zzz_attachments/anchorite-of-talos.png",
-    "zzz_attachments/Pasted image 20251006154251.png",
-    "zzz_attachments/Pasted image 20251006153744.png",
-    "zzz_attachments/Pasted image 20251006140452.png",
-    "Excalidraw",
-    "4. World/Locations/Neverwinter wood",
-    "zzz_attachments/wild-magic-effect.png",
-    "zzz_attachments/rock-gnome-recluse.png",
-    "zzz_attachments/mimic.png"
+    "1. PCs/Garmiir.md",
+    "1. PCs/Simon.pdf",
+    "3. Sessions/Session 13",
+    "6. Rules/Monsters/Orc.md",
+    "6. Rules/Items/Wand of smiles.md",
+    "4. World/Locations/Conyberry.md",
+    "6. Rules/Monsters/Young white dragon.md",
+    "4. World/Locations/Shrine Of Sarvas.md",
+    "Adamantine Greatsword.md",
+    "zzz_attachments/Pasted image 20260218191936.png",
+    "3. Sessions/Session 11/11-notes.md",
+    "3. Sessions/Session 12",
+    "3. Sessions/Session 11/Untitled",
+    "3. Sessions/Session 11",
+    "3. Sessions/Session 10",
+    "zzz_attachments/Pasted image 20260112174404.png",
+    "zzz_attachments/Pasted image 20260112174040.png",
+    "zzz_attachments/Pasted image 20260112171029.png",
+    "zzz_attachments/Pasted image 20260112170948.png",
+    "zzz_attachments/Pasted image 20260112150831.png",
+    "zzz_attachments/Pasted image 20260111213544.png",
+    "zzz_attachments/Pasted image 20251215170454.png",
+    "zzz_attachments/Pasted image 20251215153853.png",
+    "zzz_attachments/ankheg.png"
   ]
 }

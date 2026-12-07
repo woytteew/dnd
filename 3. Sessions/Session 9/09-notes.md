@@ -1,0 +1,7 @@
+- 5 predplacenych noci
+- Zastavili se u orku a [[Don Jon Raskin]] jim rekl ze na ty orky mohl zautocit drak
+- Sli do dolu z bocni cesty a porazili Carrion Clawlera
+- S [[Don Jon Raskin]] porazili vsechny krysodlaky
+- [[Solrig]] dostal lycantropii
+	- Par dni bude trvat nez se projevi
+- 

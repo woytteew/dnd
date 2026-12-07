@@ -1,0 +1,2 @@
+- Musim vyresit kdy [[Solrig]] zacne projevovat [[Lycanthropy]]
+- velky fight s orky a ogry, koncilo vitezstvim
